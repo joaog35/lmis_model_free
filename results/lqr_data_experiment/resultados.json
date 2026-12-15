@@ -1,0 +1,1039 @@
+{
+  "configuracao": {
+    "horizon": 40,
+    "eps": 1e-08,
+    "beta": 1.0,
+    "residual_tol": 1e-07,
+    "opt_tol": 0.0001
+  },
+  "sistemas": [
+    {
+      "sistema": 1,
+      "dados": {
+        "posto": 8,
+        "valores_singulares": [
+          7.713399208837922,
+          1.2973774883580749,
+          0.40834510649833944,
+          0.2658830496767952,
+          0.22863624192169754,
+          0.20152003779578226,
+          0.07062318283742341,
+          0.012499117777736697
+        ],
+        "tolerancia_posto": 1.3701749439643724e-14,
+        "condicionamento": 617.1154913490735,
+        "residuo_projecao": 1.0444983742771147e-14,
+        "residuo_dinamica": 4.627913933290432e-17,
+        "rho_A": 0.7255849632313711,
+        "custo_coleta": 61.515183942959
+      },
+      "metodos": {
+        "riccati": {
+          "rho_malha_fechada": 0.3148532868124136,
+          "residuo_lyapunov": 1.464386963150135e-16,
+          "custo_direto": 38.5973913106041,
+          "cauda_direto": 2.4215057827514536e-39,
+          "erro_truncamento_direto": 1.4210854715202004e-14,
+          "custo_apos_coleta": 61.961190137000536,
+          "cauda_apos_coleta": 2.652955804624824e-33,
+          "erro_truncamento_apos_coleta": 0.0,
+          "status": "referencia",
+          "resultado": "validado",
+          "objetivo": null,
+          "tr_P_star": 4.587855404447318,
+          "J_star": 38.5973913106041,
+          "J_coleta_mais_J_star": 61.961190137000536,
+          "erros_riccati": {
+            "P_K": 7.395549116528075e-16
+          },
+          "ganho": [
+            [
+              -0.16722545206664638,
+              -0.21693079346767377,
+              -0.00439336298297669,
+              -0.00780048954420352
+            ],
+            [
+              -0.004429083895123636,
+              -0.16532676781333683,
+              -0.1638122719311883,
+              -0.004408228552527323
+            ],
+            [
+              -0.007629295912690879,
+              -0.003257491071365248,
+              -0.21559704265986823,
+              -0.2199469578422738
+            ],
+            [
+              -0.2215557097677798,
+              -0.00784916988723376,
+              -0.007656086596801083,
+              -0.22333463852231805
+            ]
+          ]
+        },
+        "proposta": {
+          "lmis": {
+            "Y_menos_epsI": {
+              "lambda_min": 0.21155140481199128,
+              "violacao": 0.0
+            },
+            "M": {
+              "lambda_min": -4.96000021759091e-10,
+              "violacao": 2.4801326956730347e-10
+            },
+            "L": {
+              "lambda_min": -4.3307468269995407e-10,
+              "violacao": 2.08865150077884e-10
+            }
+          },
+          "lambda_min_Y": 0.21155141481199155,
+          "residuo_DG_Y": 9.017174518151915e-15,
+          "residuo_A_K_dados": 1.0449960396777328e-14,
+          "tr_Gamma": 4.587855396531812,
+          "limite_direto": 38.59739124020808,
+          "limite_apos_coleta": 61.961190136178224,
+          "rho_malha_fechada": 0.3148574243391045,
+          "residuo_lyapunov": 2.060381710253987e-16,
+          "custo_direto": 38.597391312001555,
+          "cauda_direto": 2.4240590343991326e-39,
+          "erro_truncamento_direto": 1.4210854715202004e-14,
+          "custo_apos_coleta": 61.9611901370124,
+          "cauda_apos_coleta": 2.6551826667829284e-33,
+          "erro_truncamento_apos_coleta": 7.105427357601002e-15,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": 7.854249900873374e-15,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            },
+            "P_bar_menos_P_K": {
+              "lambda_min": -1.4620068774590426e-09,
+              "violacao": 1.4620068774590426e-09,
+              "violacao_escala_par": 1.1158179999682447e-09
+            },
+            "Gamma_menos_P_bar": {
+              "lambda_min": -1.1547742572676439e-09,
+              "violacao": 1.1547742572676439e-09,
+              "violacao_escala_par": 8.813350493951287e-10
+            }
+          },
+          "erros_riccati": {
+            "Gamma": 1.7574014838610387e-09,
+            "P_bar": 1.0198322835031107e-09,
+            "tr_Gamma": 1.7253171441821384e-09,
+            "K": 4.468406664579209e-06,
+            "P_K": 2.197069426161024e-11,
+            "custo_direto": 3.620588782498595e-11,
+            "custo_apos_coleta": 1.9150800139501798e-13
+          },
+          "residuo_maximo": 1.1158179999682447e-09,
+          "ganho": [
+            [
+              -0.16722475089742245,
+              -0.2169302849191093,
+              -0.0043926610851547305,
+              -0.007799456627786632
+            ],
+            [
+              -0.004428488897704942,
+              -0.16532625387899322,
+              -0.16381148645672766,
+              -0.0044071121717627285
+            ],
+            [
+              -0.0076281287906963076,
+              -0.003256824548023355,
+              -0.21559557128818657,
+              -0.21994485603061847
+            ],
+            [
+              -0.22155451863171802,
+              -0.007848594891993393,
+              -0.007654794567366956,
+              -0.2233328034048656
+            ]
+          ],
+          "status": "optimal",
+          "solver": "CLARABEL",
+          "objetivo": 4.587855396531812,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "optimal",
+              "residuo_maximo": 1.1158179999682447e-09,
+              "erro_riccati_maximo": 4.468406664579209e-06
+            }
+          ]
+        },
+        "original": {
+          "lmis": {
+            "H22_menos_epsI": {
+              "lambda_min": 1.5177964721991668,
+              "violacao": 0.0
+            },
+            "M1": {
+              "lambda_min": 2.1204399071628502e-10,
+              "violacao": 0.0
+            },
+            "M2": {
+              "lambda_min": -4.900071588313273e-09,
+              "violacao": 3.216812322944661e-10
+            }
+          },
+          "lambda_min_H22": 1.5177964821991663,
+          "rho_malha_fechada": 0.31485230351030447,
+          "residuo_lyapunov": 1.4721570801663907e-16,
+          "custo_direto": 38.59739131074555,
+          "cauda_direto": 2.420893114148578e-39,
+          "erro_truncamento_direto": 2.1316282072803006e-14,
+          "custo_apos_coleta": 61.96119013700237,
+          "cauda_apos_coleta": 2.6524222140080595e-33,
+          "erro_truncamento_apos_coleta": 1.4210854715202004e-14,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": 8.971314212453337e-14,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            }
+          },
+          "erros_riccati": {
+            "W": 1.7641869505543793e-07,
+            "P_H": 1.7658377190453143e-07,
+            "K": 2.310045369185544e-06,
+            "P_K": 3.997194347940336e-12,
+            "custo_direto": 3.664696955021992e-12,
+            "custo_apos_coleta": 2.958626608378122e-14
+          },
+          "residuo_maximo": 3.216812322944661e-10,
+          "ganho": [
+            [
+              -0.16722519942074243,
+              -0.21693049848454765,
+              -0.004393560900835812,
+              -0.007800305252274179
+            ],
+            [
+              -0.0044291572657347575,
+              -0.16532576923189582,
+              -0.1638133240427956,
+              -0.004408510078911274
+            ],
+            [
+              -0.007629329270343194,
+              -0.003258352919499497,
+              -0.21559737366239118,
+              -0.21994718486807355
+            ],
+            [
+              -0.22155563938290163,
+              -0.00784905259221959,
+              -0.007657345207635486,
+              -0.22333528332758223
+            ]
+          ],
+          "status": "optimal",
+          "solver": "CLARABEL",
+          "objetivo": 4.587855425226708,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "optimal",
+              "residuo_maximo": 3.216812322944661e-10,
+              "erro_riccati_maximo": 2.310045369185544e-06
+            }
+          ]
+        },
+        "epigrafica": {
+          "lmis": {
+            "Y_menos_epsI": {
+              "lambda_min": 0.3309330604077204,
+              "violacao": 0.0
+            },
+            "M": {
+              "lambda_min": -2.8338382976271995e-08,
+              "violacao": 1.416919114847647e-08
+            },
+            "L": {
+              "lambda_min": 1.183405428107928e-08,
+              "violacao": 0.0
+            },
+            "epigrafe": {
+              "lambda_min": -1.6718861834032845e-08,
+              "violacao": 4.986697847906233e-09
+            }
+          },
+          "lambda_min_Y": 0.3309330704077204,
+          "residuo_DG_Y": 5.4276630753343656e-15,
+          "residuo_A_K_dados": 5.500892593877462e-15,
+          "tr_Gamma": 4.587855378443104,
+          "limite_direto": 38.597390244198166,
+          "limite_apos_coleta": 61.96119012740862,
+          "rho_malha_fechada": 0.31485332480957795,
+          "residuo_lyapunov": 3.077948738711103e-16,
+          "custo_direto": 38.59739131060421,
+          "cauda_direto": 2.421529159647972e-39,
+          "erro_truncamento_direto": 1.4210854715202004e-14,
+          "custo_apos_coleta": 61.96119013700054,
+          "cauda_apos_coleta": 2.6529762869885755e-33,
+          "erro_truncamento_apos_coleta": 0.0,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": -9.565493806720009e-16,
+              "violacao": 9.565493806720009e-16,
+              "violacao_escala_par": 7.300478768663328e-16
+            },
+            "P_bar_menos_P_K": {
+              "lambda_min": -7.670574627101541e-08,
+              "violacao": 7.670574627101541e-08,
+              "violacao_escala_par": 5.8542578501552906e-08
+            },
+            "Gamma_menos_P_bar": {
+              "lambda_min": 3.1500469756771176e-08,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            }
+          },
+          "erros_riccati": {
+            "Gamma": 2.2086018053309808e-08,
+            "P_bar": 4.544919865826678e-08,
+            "tr_Gamma": 5.6680543741871696e-09,
+            "H": 1.1201776298744732e-07,
+            "W_H": 1.4676376731934747e-07,
+            "K": 4.994299831492046e-08,
+            "P_K": 1.949519359011478e-15,
+            "custo_direto": 2.7613630544697784e-15,
+            "custo_apos_coleta": 1.1467544993713652e-16
+          },
+          "residuo_maximo": 5.8542578501552906e-08,
+          "ganho": [
+            [
+              -0.16722543724758965,
+              -0.2169307749162875,
+              -0.004393361836665417,
+              -0.007800487594590557
+            ],
+            [
+              -0.004429082712928754,
+              -0.16532675351950307,
+              -0.1638122580346325,
+              -0.004408227221554507
+            ],
+            [
+              -0.007629293850711087,
+              -0.0032574901143951466,
+              -0.21559702424035634,
+              -0.21994693830448003
+            ],
+            [
+              -0.22155569017713422,
+              -0.007849168005447972,
+              -0.007656084554493204,
+              -0.22333461834421664
+            ]
+          ],
+          "status": "optimal_inaccurate",
+          "solver": "CLARABEL",
+          "objetivo": 18.48418300443197,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "optimal_inaccurate",
+              "residuo_maximo": 5.8542578501552906e-08,
+              "erro_riccati_maximo": 1.4676376731934747e-07
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-11,
+              "equilibracao": true,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "optimal_inaccurate",
+              "residuo_maximo": 5.8542578501552906e-08,
+              "erro_riccati_maximo": 1.4676376731934747e-07
+            }
+          ]
+        },
+        "gamma_mais": {
+          "lmis": {
+            "Y_menos_epsI": {
+              "lambda_min": 0.19079461848613827,
+              "violacao": 0.0
+            },
+            "M": {
+              "lambda_min": 0.012998669591771341,
+              "violacao": 0.0
+            },
+            "L": {
+              "lambda_min": 0.02416474312475534,
+              "violacao": 0.0
+            }
+          },
+          "lambda_min_Y": 0.19079462848613837,
+          "residuo_DG_Y": 7.192250589600968e-15,
+          "residuo_A_K_dados": 8.366360067772122e-15,
+          "tr_Gamma": 5.046640944892049,
+          "limite_direto": 42.45713044166452,
+          "limite_apos_coleta": 62.00579075640469,
+          "rho_malha_fechada": 0.3273278553156213,
+          "residuo_lyapunov": 3.8582880512351444e-16,
+          "custo_direto": 38.608936944569614,
+          "cauda_direto": 5.420353783852729e-38,
+          "erro_truncamento_direto": 2.1316282072803006e-14,
+          "custo_apos_coleta": 61.96130098200676,
+          "cauda_apos_coleta": 3.188827208083288e-32,
+          "erro_truncamento_apos_coleta": 2.1316282072803006e-14,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": 5.036608454298846e-07,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            },
+            "P_bar_menos_P_K": {
+              "lambda_min": 0.04389906549630257,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            },
+            "Gamma_menos_P_bar": {
+              "lambda_min": 0.054018813261653996,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            }
+          },
+          "erros_riccati": {
+            "Gamma": 0.10000000000000007,
+            "P_bar": 0.04376138433969942,
+            "tr_Gamma": 0.09999999999999992,
+            "K": 0.01768261272027929,
+            "P_K": 0.00021329239807979663,
+            "custo_direto": 0.0002991299042103685,
+            "custo_apos_coleta": 1.7889424974095995e-06
+          },
+          "residuo_maximo": 8.366360067772122e-15,
+          "ganho": [
+            [
+              -0.16218980076677572,
+              -0.21025446881357426,
+              -0.004369730627225587,
+              -0.007675078479073831
+            ],
+            [
+              -0.004189522881929727,
+              -0.16047126714651475,
+              -0.15901463096526694,
+              -0.004544553529433097
+            ],
+            [
+              -0.007504411284609782,
+              -0.0032568199441008945,
+              -0.208833477228953,
+              -0.21308532983180817
+            ],
+            [
+              -0.21435134692915425,
+              -0.007583668569930635,
+              -0.007682601308255845,
+              -0.21617637050929342
+            ]
+          ],
+          "status": "optimal",
+          "solver": "CLARABEL",
+          "objetivo": 0.0,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "optimal",
+              "residuo_maximo": 8.366360067772122e-15,
+              "erro_riccati_maximo": 0.10000000000000007
+            }
+          ]
+        },
+        "gamma_menos": {
+          "status": "infeasible",
+          "solver": "SCS",
+          "resultado": "validado",
+          "objetivo": null,
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "erro": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+              "status": "solver_error"
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-11,
+              "equilibracao": true,
+              "erro": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+              "status": "solver_error"
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-10,
+              "equilibracao": false,
+              "erro": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+              "status": "solver_error"
+            },
+            {
+              "solver": "SCS",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "infeasible"
+            }
+          ],
+          "lambda_min_Gamma_menos_P_star": -0.13102556845694868,
+          "lambda_max_Gamma_menos_P_star": -0.1000312607009485,
+          "limite_direto": 34.737652179543694,
+          "J_star": 38.5973913106041
+        }
+      }
+    },
+    {
+      "sistema": 2,
+      "dados": {
+        "posto": 8,
+        "valores_singulares": [
+          23.33223217711025,
+          1.8872674914473166,
+          0.3963295040313636,
+          0.23911611849835998,
+          0.1288138573599657,
+          0.10108229273344538,
+          0.09149352518261346,
+          0.03629031782858558
+        ],
+        "tolerancia_posto": 4.144637020628439e-14,
+        "condicionamento": 642.932704180718,
+        "residuo_projecao": 5.08332365516203e-15,
+        "residuo_dinamica": 7.909452984578906e-17,
+        "rho_A": 1.126716470597691,
+        "custo_coleta": 571.4219271903338
+      },
+      "metodos": {
+        "riccati": {
+          "rho_malha_fechada": 0.39869690051777007,
+          "residuo_lyapunov": 1.7830448653412696e-16,
+          "custo_direto": 63.42038036461414,
+          "cauda_direto": 5.2847888054515644e-31,
+          "erro_truncamento_direto": 0.0,
+          "custo_apos_coleta": 894.0868284838544,
+          "cauda_apos_coleta": 8.815804300560952e-24,
+          "erro_truncamento_apos_coleta": 0.0,
+          "status": "referencia",
+          "resultado": "validado",
+          "objetivo": null,
+          "tr_P_star": 12.911720026248673,
+          "J_star": 63.42038036461416,
+          "J_coleta_mais_J_star": 894.0868284838546,
+          "erros_riccati": {
+            "P_K": 2.9809873765459406e-15
+          },
+          "ganho": [
+            [
+              -0.1944447482848339,
+              -0.27332551799996524,
+              -0.12282905024282414,
+              -0.11850342763703602
+            ],
+            [
+              -0.12235341070048804,
+              -0.1932525955879134,
+              -0.19315395727152956,
+              -0.11745895381081299
+            ],
+            [
+              -0.1190237272819572,
+              -0.12261828414627315,
+              -0.27306328346738623,
+              -0.2687756398338429
+            ],
+            [
+              -0.27555574433475893,
+              -0.12056996375149073,
+              -0.12055862356554366,
+              -0.2709836835592722
+            ]
+          ]
+        },
+        "proposta": {
+          "lmis": {
+            "Y_menos_epsI": {
+              "lambda_min": 0.0980466430258247,
+              "violacao": 0.0
+            },
+            "M": {
+              "lambda_min": -3.0711105547777153e-09,
+              "violacao": 1.6204685951839016e-09
+            },
+            "L": {
+              "lambda_min": -2.3982451835322437e-09,
+              "violacao": 4.6103246237870675e-10
+            }
+          },
+          "lambda_min_Y": 0.09804665302582459,
+          "residuo_DG_Y": 1.6622385280133825e-14,
+          "residuo_A_K_dados": 3.002560338841509e-14,
+          "tr_Gamma": 12.911719800994117,
+          "limite_direto": 63.42038007787413,
+          "limite_apos_coleta": 894.0868282249816,
+          "rho_malha_fechada": 0.3986967848549186,
+          "residuo_lyapunov": 1.9712658378573408e-16,
+          "custo_direto": 63.42038036461528,
+          "cauda_direto": 5.284666210542047e-31,
+          "erro_truncamento_direto": 7.105427357601002e-15,
+          "custo_apos_coleta": 894.0868284838623,
+          "cauda_apos_coleta": 8.815640621379884e-24,
+          "erro_truncamento_apos_coleta": 2.2737367544323206e-13,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": -1.9094433381495646e-14,
+              "violacao": 1.9094433381495646e-14,
+              "violacao_escala_par": 3.817374824747628e-15
+            },
+            "P_bar_menos_P_K": {
+              "lambda_min": -9.220680583268006e-08,
+              "violacao": 9.220680583268006e-08,
+              "violacao_escala_par": 1.8434060452256048e-08
+            },
+            "Gamma_menos_P_bar": {
+              "lambda_min": -5.6865132354255485e-08,
+              "violacao": 5.6865132354255485e-08,
+              "violacao_escala_par": 1.1368524235289311e-08
+            }
+          },
+          "erros_riccati": {
+            "Gamma": 2.2971866280090842e-08,
+            "P_bar": 1.465451600596893e-08,
+            "tr_Gamma": 1.7445743547946143e-08,
+            "K": 1.2298648675589345e-07,
+            "P_K": 7.248618928125848e-15,
+            "custo_direto": 1.8037952437321708e-14,
+            "custo_apos_coleta": 8.773635348250924e-15
+          },
+          "residuo_maximo": 1.8434060452256048e-08,
+          "ganho": [
+            [
+              -0.19444478187484188,
+              -0.27332556037146233,
+              -0.12282907704118363,
+              -0.11850343947872566
+            ],
+            [
+              -0.12235343162660973,
+              -0.193252628084256,
+              -0.19315399214702922,
+              -0.11745896971356304
+            ],
+            [
+              -0.11902374902072256,
+              -0.12261830571697316,
+              -0.27306332280380585,
+              -0.268775678179152
+            ],
+            [
+              -0.2755557844645379,
+              -0.12056998712030854,
+              -0.1205586375616113,
+              -0.270983729084833
+            ]
+          ],
+          "status": "optimal",
+          "solver": "CLARABEL",
+          "objetivo": 12.911719800994117,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "optimal",
+              "residuo_maximo": 1.8434060452256048e-08,
+              "erro_riccati_maximo": 1.2298648675589345e-07
+            }
+          ]
+        },
+        "original": {
+          "lmis": {
+            "H22_menos_epsI": {
+              "lambda_min": 1.4533926233829808,
+              "violacao": 0.0
+            },
+            "M1": {
+              "lambda_min": 1.3864428050158098e-08,
+              "violacao": 0.0
+            },
+            "M2": {
+              "lambda_min": -6.662526114018375e-07,
+              "violacao": 7.047467552412618e-10
+            }
+          },
+          "lambda_min_H22": 1.45339263338298,
+          "rho_malha_fechada": 0.3986830411705025,
+          "residuo_lyapunov": 2.1239783658753165e-16,
+          "custo_direto": 63.420380419239606,
+          "cauda_direto": 5.270388341620136e-31,
+          "erro_truncamento_direto": 2.1316282072803006e-14,
+          "custo_apos_coleta": 894.086828807292,
+          "cauda_apos_coleta": 8.796365060759067e-24,
+          "erro_truncamento_apos_coleta": 0.0,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": 3.1068114236616274e-11,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            }
+          },
+          "erros_riccati": {
+            "W": 1.0414711480700443e-05,
+            "P_H": 1.0410617459367975e-05,
+            "K": 9.535702266352595e-05,
+            "P_K": 4.074987882545228e-09,
+            "custo_direto": 8.613235446162492e-10,
+            "custo_apos_coleta": 3.6175186244223693e-10
+          },
+          "residuo_maximo": 7.047467552412618e-10,
+          "ganho": [
+            [
+              -0.19444156494443737,
+              -0.2733869680918172,
+              -0.12278098249641506,
+              -0.11849410780660792
+            ],
+            [
+              -0.1223536173200443,
+              -0.1932877842467038,
+              -0.1931406914448218,
+              -0.11746146344617173
+            ],
+            [
+              -0.11902619760852003,
+              -0.12262714100892301,
+              -0.27306191608638947,
+              -0.2687742471217126
+            ],
+            [
+              -0.2755596314487854,
+              -0.12060585519952194,
+              -0.12054917176223529,
+              -0.2709864735100456
+            ]
+          ],
+          "status": "optimal_inaccurate",
+          "solver": "CLARABEL",
+          "objetivo": 12.911720055185537,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "optimal_inaccurate",
+              "residuo_maximo": 7.047467552412618e-10,
+              "erro_riccati_maximo": 9.535702266352595e-05
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-11,
+              "equilibracao": true,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "optimal_inaccurate",
+              "residuo_maximo": 7.047467552412618e-10,
+              "erro_riccati_maximo": 9.535702266352595e-05
+            }
+          ]
+        },
+        "epigrafica": {
+          "lmis": {
+            "Y_menos_epsI": {
+              "lambda_min": 0.16453614194631636,
+              "violacao": 0.0
+            },
+            "M": {
+              "lambda_min": -1.5398695065855218e-09,
+              "violacao": 7.699347539639815e-10
+            },
+            "L": {
+              "lambda_min": -3.521482596040687e-10,
+              "violacao": 6.769607105117182e-11
+            },
+            "epigrafe": {
+              "lambda_min": -6.561227690982723e-10,
+              "violacao": 1.0511035299402007e-10
+            }
+          },
+          "lambda_min_Y": 0.1645361519463163,
+          "residuo_DG_Y": 1.1538080019267993e-12,
+          "residuo_A_K_dados": 8.704773142667193e-13,
+          "tr_Gamma": 12.911719981719441,
+          "limite_direto": 63.42038066178578,
+          "limite_apos_coleta": 894.0868305690656,
+          "rho_malha_fechada": 0.39869690438690353,
+          "residuo_lyapunov": 2.0373060744511212e-16,
+          "custo_direto": 63.420380364614125,
+          "cauda_direto": 5.284792907102442e-31,
+          "erro_truncamento_direto": 2.1316282072803006e-14,
+          "custo_apos_coleta": 894.0868284838543,
+          "cauda_apos_coleta": 8.815809777371651e-24,
+          "erro_truncamento_apos_coleta": 0.0,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": -1.91389058483485e-14,
+              "violacao": 1.91389058483485e-14,
+              "violacao_escala_par": 3.826265796894675e-15
+            },
+            "P_bar_menos_P_K": {
+              "lambda_min": -4.304694890719443e-08,
+              "violacao": 4.304694890719443e-08,
+              "violacao_escala_par": 8.605981427014748e-09
+            },
+            "Gamma_menos_P_bar": {
+              "lambda_min": -8.611811040196062e-09,
+              "violacao": 8.611811040196062e-09,
+              "violacao_escala_par": 1.7216803601458914e-09
+            }
+          },
+          "erros_riccati": {
+            "Gamma": 7.697367601447279e-09,
+            "P_bar": 6.880290483169141e-09,
+            "tr_Gamma": 3.4487451529972007e-09,
+            "H": 1.1145244935908518e-08,
+            "W_H": 1.2349087556225662e-08,
+            "K": 4.431609109946055e-09,
+            "P_K": 2.9418092927159894e-15,
+            "custo_direto": 2.240739433207665e-16,
+            "custo_apos_coleta": 1.2715413548189745e-16
+          },
+          "residuo_maximo": 8.605981427014748e-09,
+          "ganho": [
+            [
+              -0.19444474707833845,
+              -0.2733255162521782,
+              -0.1228290497178102,
+              -0.11850342721663716
+            ],
+            [
+              -0.12235341006816111,
+              -0.1932525945249847,
+              -0.19315395601727112,
+              -0.117458953476172
+            ],
+            [
+              -0.11902372661131427,
+              -0.12261828377194034,
+              -0.2730632814347024,
+              -0.2687756384795813
+            ],
+            [
+              -0.2755557428217353,
+              -0.12056996341464755,
+              -0.12055862307806528,
+              -0.2709836820541025
+            ]
+          ],
+          "status": "optimal",
+          "solver": "CLARABEL",
+          "objetivo": 44.52665012165196,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "optimal",
+              "residuo_maximo": 8.605981427014748e-09,
+              "erro_riccati_maximo": 1.2349087556225662e-08
+            }
+          ]
+        },
+        "gamma_mais": {
+          "lmis": {
+            "Y_menos_epsI": {
+              "lambda_min": 0.10190909913245615,
+              "violacao": 0.0
+            },
+            "M": {
+              "lambda_min": 0.005253923856693154,
+              "violacao": 0.0
+            },
+            "L": {
+              "lambda_min": 0.010961905195845976,
+              "violacao": 0.0
+            }
+          },
+          "lambda_min_Y": 0.1019091091324562,
+          "residuo_DG_Y": 1.8072265696398853e-09,
+          "residuo_A_K_dados": 7.287268135342738e-14,
+          "tr_Gamma": 14.202892028873542,
+          "limite_direto": 69.76241840107559,
+          "limite_apos_coleta": 926.3533186132066,
+          "rho_malha_fechada": 0.42067860666907986,
+          "residuo_lyapunov": 2.324879417736516e-16,
+          "custo_direto": 63.46057568217876,
+          "cauda_direto": 3.844619273012949e-29,
+          "erro_truncamento_direto": 2.842170943040401e-14,
+          "custo_apos_coleta": 894.3800298649361,
+          "cauda_apos_coleta": 2.7369080189577593e-22,
+          "erro_truncamento_apos_coleta": 0.0,
+          "ordem_loewner": {
+            "P_K_menos_P_star": {
+              "lambda_min": 1.321419626032704e-05,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            },
+            "P_bar_menos_P_K": {
+              "lambda_min": 0.06983368122545575,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            },
+            "Gamma_menos_P_bar": {
+              "lambda_min": 0.10348909750975036,
+              "violacao": 0.0,
+              "violacao_escala_par": 0.0
+            }
+          },
+          "erros_riccati": {
+            "Gamma": 0.10000000000000009,
+            "P_bar": 0.03532053495330182,
+            "tr_Gamma": 0.10000000000000012,
+            "K": 0.024844304593422885,
+            "P_K": 0.0002577046844416142,
+            "custo_direto": 0.0006337918084616896,
+            "custo_apos_coleta": 0.0003279339005349624
+          },
+          "residuo_maximo": 1.8072265696398853e-09,
+          "ganho": [
+            [
+              -0.18799754011260986,
+              -0.26231484077040956,
+              -0.1221506828543676,
+              -0.11751202226047922
+            ],
+            [
+              -0.11762886914380495,
+              -0.188040277879999,
+              -0.18607579907138075,
+              -0.11403107640929797
+            ],
+            [
+              -0.1142654764032206,
+              -0.11845783267451303,
+              -0.26474922883046365,
+              -0.26131527715485264
+            ],
+            [
+              -0.26550060533260567,
+              -0.1159485651888743,
+              -0.1178908088118622,
+              -0.26410302389155776
+            ]
+          ],
+          "status": "optimal_inaccurate",
+          "solver": "CLARABEL",
+          "objetivo": 0.0,
+          "resultado": "validado",
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "erro": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+              "status": "solver_error"
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-11,
+              "equilibracao": true,
+              "erro": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+              "status": "solver_error"
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-10,
+              "equilibracao": false,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "optimal_inaccurate",
+              "residuo_maximo": 1.8072265696398853e-09,
+              "erro_riccati_maximo": 0.10000000000000012
+            }
+          ]
+        },
+        "gamma_menos": {
+          "status": "infeasible",
+          "solver": "SCS",
+          "resultado": "validado",
+          "objetivo": null,
+          "tentativas": [
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "infeasible_inaccurate"
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-11,
+              "equilibracao": true,
+              "avisos": [
+                "Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information."
+              ],
+              "status": "infeasible_inaccurate"
+            },
+            {
+              "solver": "CLARABEL",
+              "tolerancia": 1e-10,
+              "equilibracao": false,
+              "erro": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.",
+              "status": "solver_error"
+            },
+            {
+              "solver": "SCS",
+              "tolerancia": 1e-09,
+              "equilibracao": true,
+              "avisos": [],
+              "status": "infeasible"
+            }
+          ],
+          "lambda_min_Gamma_menos_P_star": -0.5001980224134265,
+          "lambda_max_Gamma_menos_P_star": -0.1821565274226458,
+          "limite_direto": 57.07834232815276,
+          "J_star": 63.42038036461416
+        }
+      }
+    }
+  ]
+}

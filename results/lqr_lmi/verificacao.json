@@ -1,0 +1,22 @@
+{
+  "cases": [
+    9,
+    4
+  ],
+  "paired_costs": 40,
+  "passed": true,
+  "checks": [
+    "coletas 8 transições / 9 estados",
+    "posto 8",
+    "blocos e sinais das LMIs",
+    "ganhos e normas",
+    "custos pareados",
+    "estabilidade",
+    "trajetórias e controles",
+    "custos de trajetória",
+    "artefatos e referências no relatório",
+    "logs completos nas tabelas",
+    "autovalores e violações originais nas tabelas",
+    "validação numérica dos ganhos e custos"
+  ]
+}
