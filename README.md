@@ -4,19 +4,19 @@
 
 Os casos 9 e 4 seguem a Seção 5.1.1, a Tabela 5 e o apêndice do artigo de [Farjadnasab e Babazadeh (2022)](https://doi.org/10.1016/j.automatica.2021.110060).
 
-Para $x_{k+1}=Ax_k+Bu_k$ e $u_k=Kx_k$, defina $D=\begin{bmatrix}X_-\\U_-\end{bmatrix}$, $X_+=[x_1\;\cdots\;x_\ell]$ e $\Lambda=\mathop{\mathrm{diag}}(Q,R)$.
+Para $x_{k+1}=Ax_k+Bu_k$ e $u_k=Kx_k$, defina $`D=\begin{bmatrix}X_-\\U_-\end{bmatrix}`$, $`X_+=[x_1\;\cdots\;x_\ell]`$ e $\Lambda=\mathop{\mathrm{diag}}(Q,R)$.
 
 ### Método original
 
 Maximiza-se $\mathop{\mathrm{tr}}(W)$ sobre $H=H^\top$ e $W=W^\top$, com $H_{22}\succ0$ e
 
-$$
+```math
 M_1=\begin{bmatrix} H_{11}-W & H_{12}\\ H_{12}^\top & H_{22}\end{bmatrix}\succeq0,\qquad
 M_2=\begin{bmatrix}
 X_+^\top H_{11}X_+ - D^\top(H-\Lambda)D & X_+^\top H_{12}\\
 H_{12}^\top X_+ & H_{22}
 \end{bmatrix}\succeq0.
-$$
+```
 
 Recupera-se $K=-H_{22}^{-1}H_{12}^\top$. Quando a auditoria de Bellman excede a tolerância, repete-se a síntese usando a congruência de $M_2$ com $\mathop{\mathrm{diag}}(D^{-1},I_m)$. As margens são medidas no bloco original.
 
@@ -24,19 +24,19 @@ Recupera-se $K=-H_{22}^{-1}H_{12}^\top$. Quando a auditoria de Bellman excede a 
 
 Com $S=\Lambda^{1/2}$, $Z=X_+G$ e $Y_{11}$ o bloco de estados de $Y$, usam-se $DG=Y$, $Y\succ0$ e
 
-$$
+```math
 M=\begin{bmatrix}
 Y & Z^\top & YS\\
 Z & Y_{11} & 0\\
 SY & 0 & I_{n+m}
 \end{bmatrix}\succeq0,\qquad
 L=\begin{bmatrix}\Gamma & I_n\\ I_n & Y_{11}\end{bmatrix}\succeq0.
-$$
+```
 
 - **Custo garantido.** Resolve-se a viabilidade com $\Gamma=2Q$ fixada e objetivo constante zero. O múltiplo de $Q$ segue a escala de custo dos estados e deixa folga no orçamento de custo.
 - **Ótimo recuperado.** Minimiza-se $\mathop{\mathrm{tr}}(\Gamma)$, com $\Gamma$ variável.
 
-Em ambos, recupera-se $K=Y_{21}Y_{11}^{-1}$. O deslocamento numérico é $\varepsilon I$ com $\varepsilon=10^{-8}$ apenas nas condições $H_{22}\succ0$ e $Y\succ0$. Cada margem de LMI é $\lambda_{\min}((M+M^\top)/2)$, e a tolerância para os resíduos escalados é $10^{-7}$. Os blocos $\lambda_1,\lambda_2$ são $(M_1,M_2)$ ou $(M,L)$, conforme o método. A margem $\lambda_+$ se refere a $H_{22}$ ou $Y$, e $\delta(DG-Y)=\|DG-Y\|_F/\max(1,\|Y\|_F)$.
+Em ambos, recupera-se $K=Y_{21}Y_{11}^{-1}$. O deslocamento numérico é $\varepsilon I$ com $\varepsilon=10^{-8}$ apenas nas condições $H_{22}\succ0$ e $Y\succ0$. Cada margem de LMI é $\lambda_{\min}((M+M^\top)/2)$, e a tolerância para os resíduos escalados é $10^{-7}$. Os blocos $\lambda_1,\lambda_2$ são $(M_1,M_2)$ ou $(M,L)$, conforme o método. A margem $\lambda_+$ se refere a $H_{22}$ ou $Y$, e $`\delta(DG-Y)=\|DG-Y\|_F/\max(1,\|Y\|_F)`$.
 
 ### Protocolo de reprodução
 
@@ -48,19 +48,19 @@ São usadas oito transições determinísticas por planta, com $x_0=(1,2,3,4)^\t
 
 Um ganho certificado deve satisfazer $P^\star\preceq P_K\preceq\Gamma$. A varredura usa $\Gamma=\alpha P^\star$, com $\alpha=1,\ldots,12$. Para $\alpha\ge1$, o controlador ótimo satisfaz a cota no problema exato. O valor de Riccati fixa a cota e serve de referência de custo. As curvas usam os ganhos retornados pelos SDPs, cujos status e resíduos são registrados na tabela. Como o objetivo de viabilidade é constante, o custo realizado pode variar com a folga na cota.
 
-Na comparação dos ganhos, os erros espectrais absoluto e relativo são $\|K-K^\star\|_2$ e $\|K-K^\star\|_2/\|K^\star\|_2$, com $\|M\|_2=\sigma_{\max}(M)$. Os erros usam os ganhos antes do arredondamento.
+Na comparação dos ganhos, os erros espectrais absoluto e relativo são $`\|K-K^\star\|_2`$ e $`\|K-K^\star\|_2/\|K^\star\|_2`$, com $`\|M\|_2=\sigma_{\max}(M)`$. Os erros usam os ganhos antes do arredondamento.
 
 ## Caso 9
 
 A planta é instável em malha aberta. A Tabela 5 e o apêndice fornecem $B=R=I_4$ e
 
-$$
+```math
 A_9=\begin{bmatrix}
 0{,}3 & 0{,}4 & 0{,}2 & 0{,}2\\ 0{,}2 & 0{,}3 & 0{,}3 & 0{,}2\\
 0{,}2 & 0{,}2 & 0{,}4 & 0{,}4\\ 0{,}4 & 0{,}2 & 0{,}2 & 0{,}4
 \end{bmatrix},\qquad
 Q_9=\begin{bmatrix}3&-1&0&-1\\-1&3&-1&0\\0&-1&3&-1\\-1&0&-1&3\end{bmatrix}.
-$$
+```
 
 A condição inicial é a da demonstração do caso 9 no artigo e a cota matricial prescrita é $\Gamma_9=2Q_9$.
 
@@ -180,12 +180,12 @@ Fixa-se $\Gamma=0{,}9P^\star$ e executa-se o mesmo SDP de viabilidade. Uma marge
 
 A planta é estável em malha aberta. A Tabela 5 e o apêndice fornecem $B=Q_4=R=I_4$ e
 
-$$
+```math
 A_4=\begin{bmatrix}
 0{,}3 & 0{,}4 & 0 & 0\\ 0 & 0{,}3 & 0{,}3 & 0\\
 0 & 0 & 0{,}4 & 0{,}4\\ 0{,}4 & 0 & 0 & 0{,}4
 \end{bmatrix}.
-$$
+```
 
 Usa-se a mesma condição inicial do caso 9, como na coleta do projeto, e $\Gamma_4=2I_4$ para o custo garantido.
 
