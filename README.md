@@ -13,8 +13,8 @@ Maximiza-se $\mathop{\mathrm{tr}}(W)$ sobre $H=H^\top$ e $W=W^\top$, com $H_{22}
 ```math
 M_1=\begin{bmatrix} H_{11}-W & H_{12}\\ H_{12}^\top & H_{22}\end{bmatrix}\succeq0,\qquad
 M_2=\begin{bmatrix}
-X_+^\top H_{11}X_+ - D^\top(H-\Lambda)D & X_+^\top H_{12}\\
-H_{12}^\top X_+ & H_{22}
+X_+^\top H_{11}X_+ - D^\top(H-\Lambda)D & X_+^\top H_{12}
+\\ H_{12}^\top X_+ & H_{22}
 \end{bmatrix}\succeq0.
 ```
 
@@ -26,9 +26,9 @@ Com $S=\Lambda^{1/2}$, $Z=X_+G$ e $Y_{11}$ o bloco de estados de $Y$, usam-se $D
 
 ```math
 M=\begin{bmatrix}
-Y & Z^\top & YS\\
-Z & Y_{11} & 0\\
-SY & 0 & I_{n+m}
+Y & Z^\top & YS
+\\ Z & Y_{11} & 0
+\\ SY & 0 & I_{n+m}
 \end{bmatrix}\succeq0,\qquad
 L=\begin{bmatrix}\Gamma & I_n\\ I_n & Y_{11}\end{bmatrix}\succeq0.
 ```
@@ -56,8 +56,10 @@ A planta é instável em malha aberta. A Tabela 5 e o apêndice fornecem $B=R=I_
 
 ```math
 A_9=\begin{bmatrix}
-0{,}3 & 0{,}4 & 0{,}2 & 0{,}2\\ 0{,}2 & 0{,}3 & 0{,}3 & 0{,}2\\
-0{,}2 & 0{,}2 & 0{,}4 & 0{,}4\\ 0{,}4 & 0{,}2 & 0{,}2 & 0{,}4
+0{,}3 & 0{,}4 & 0{,}2 & 0{,}2
+\\ 0{,}2 & 0{,}3 & 0{,}3 & 0{,}2
+\\ 0{,}2 & 0{,}2 & 0{,}4 & 0{,}4
+\\ 0{,}4 & 0{,}2 & 0{,}2 & 0{,}4
 \end{bmatrix},\qquad
 Q_9=\begin{bmatrix}3&-1&0&-1\\-1&3&-1&0\\0&-1&3&-1\\-1&0&-1&3\end{bmatrix}.
 ```
@@ -182,8 +184,10 @@ A planta é estável em malha aberta. A Tabela 5 e o apêndice fornecem $B=Q_4=R
 
 ```math
 A_4=\begin{bmatrix}
-0{,}3 & 0{,}4 & 0 & 0\\ 0 & 0{,}3 & 0{,}3 & 0\\
-0 & 0 & 0{,}4 & 0{,}4\\ 0{,}4 & 0 & 0 & 0{,}4
+0{,}3 & 0{,}4 & 0 & 0
+\\ 0 & 0{,}3 & 0{,}3 & 0
+\\ 0 & 0 & 0{,}4 & 0{,}4
+\\ 0{,}4 & 0 & 0 & 0{,}4
 \end{bmatrix}.
 ```
 
