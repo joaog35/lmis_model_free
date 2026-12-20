@@ -4,11 +4,11 @@
 
 Os casos 9 e 4 seguem a Seção 5.1.1, a Tabela 5 e o apêndice do artigo de [Farjadnasab e Babazadeh (2022)](https://doi.org/10.1016/j.automatica.2021.110060).
 
-Para $x_{k+1}=Ax_k+Bu_k$ e $u_k=Kx_k$, defina $D=\begin{bmatrix}X_-\\U_-\end{bmatrix}$, $X_+=[x_1\;\cdots\;x_\ell]$ e $\Lambda=\operatorname{diag}(Q,R)$.
+Para $x_{k+1}=Ax_k+Bu_k$ e $u_k=Kx_k$, defina $D=\begin{bmatrix}X_-\\U_-\end{bmatrix}$, $X_+=[x_1\;\cdots\;x_\ell]$ e $\Lambda=\mathop{\mathrm{diag}}(Q,R)$.
 
 ### Método original
 
-Maximiza-se $\operatorname{tr}(W)$ sobre $H=H^\top$ e $W=W^\top$, com $H_{22}\succ0$ e
+Maximiza-se $\mathop{\mathrm{tr}}(W)$ sobre $H=H^\top$ e $W=W^\top$, com $H_{22}\succ0$ e
 
 $$
 M_1=\begin{bmatrix} H_{11}-W & H_{12}\\ H_{12}^\top & H_{22}\end{bmatrix}\succeq0,\qquad
@@ -18,7 +18,7 @@ H_{12}^\top X_+ & H_{22}
 \end{bmatrix}\succeq0.
 $$
 
-Recupera-se $K=-H_{22}^{-1}H_{12}^\top$. Quando a auditoria de Bellman excede a tolerância, repete-se a síntese usando a congruência de $M_2$ com $\operatorname{diag}(D^{-1},I_m)$. As margens são medidas no bloco original.
+Recupera-se $K=-H_{22}^{-1}H_{12}^\top$. Quando a auditoria de Bellman excede a tolerância, repete-se a síntese usando a congruência de $M_2$ com $\mathop{\mathrm{diag}}(D^{-1},I_m)$. As margens são medidas no bloco original.
 
 ### Custo garantido e ótimo recuperado
 
@@ -34,7 +34,7 @@ L=\begin{bmatrix}\Gamma & I_n\\ I_n & Y_{11}\end{bmatrix}\succeq0.
 $$
 
 - **Custo garantido.** Resolve-se a viabilidade com $\Gamma=2Q$ fixada e objetivo constante zero. O múltiplo de $Q$ segue a escala de custo dos estados e deixa folga no orçamento de custo.
-- **Ótimo recuperado.** Minimiza-se $\operatorname{tr}(\Gamma)$, com $\Gamma$ variável.
+- **Ótimo recuperado.** Minimiza-se $\mathop{\mathrm{tr}}(\Gamma)$, com $\Gamma$ variável.
 
 Em ambos, recupera-se $K=Y_{21}Y_{11}^{-1}$. O deslocamento numérico é $\varepsilon I$ com $\varepsilon=10^{-8}$ apenas nas condições $H_{22}\succ0$ e $Y\succ0$. Cada margem de LMI é $\lambda_{\min}((M+M^\top)/2)$, e a tolerância para os resíduos escalados é $10^{-7}$. Os blocos $\lambda_1,\lambda_2$ são $(M_1,M_2)$ ou $(M,L)$, conforme o método. A margem $\lambda_+$ se refere a $H_{22}$ ou $Y$, e $\delta(DG-Y)=\|DG-Y\|_F/\max(1,\|Y\|_F)$.
 
